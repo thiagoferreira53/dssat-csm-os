@@ -416,7 +416,7 @@ C-GH      IF (snow.GT.0) THEN
               P1DA=AMAX1(.0,(P1D/10000)-(P1D/10000)*P1DAFAC*(LNUMSD-5.))
               !P1DAFAC is an age adjustment factor
               !DF = AMAX1(0.0,AMIN1(1.0,1.0-(P1D/10000)*(P1DT-DAYLT)**2))
-              DF = AMAX1(0.0,AMIN1(1.0,1.0-(P1DXT/10000)*(P1DT-DAYLT)**2))
+              DF=AMAX1(0.0,AMIN1(1.0,1.0-(P1DXT/10000)*(P1DT-DAYLT)**2))
             ELSE                      ! Short day plants
               DF = 
      &         AMAX1(0.0,AMIN1(1.0,1.0-(ABS(P1D)/1000)*(DAYLT-P1DT)))
